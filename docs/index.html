@@ -3,45 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OneBrowse — your sites, without pop-ups</title>
-<meta name="description" content="A free browser for the sites you actually use. Pop-ups, redirects and overlays stopped before you see them. No ads, no subscriptions.">
+<title>OneBrowse: websites that act like apps</title>
+<meta name="description" content="A web browser for iPhone, iPad and Mac. Pin a site and it opens like an app, with ads, pop-ups and trackers blocked.">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="img/icon.png" alt="">OneBrowse</a>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-</div></header>
-
-<section class="hero"><div class="wrap">
-  <div class="pill">Free · No ads · No subscriptions</div>
-  <h1>Your sites. <span>Zero pop&#8209;ups.</span></h1>
-  <p class="lead">OneBrowse is a browser for the one or two sites you actually use: the news, sports and recipe sites that fight you on a phone. Pin a site, tap its button, and everything it throws at you — pop-ups, redirects, overlays, cookie walls — is stopped before you see it.</p>
-  <a class="cta" href="https://apps.apple.com/app/id6808476200">Download on the App Store</a>
-  <div class="gallery"><div class="gallery-inner"><img src="img/frame-01.png" alt="OneBrowse screenshot 1" loading="lazy"><img src="img/frame-02.png" alt="OneBrowse screenshot 2" loading="lazy"><img src="img/frame-03.png" alt="OneBrowse screenshot 3" loading="lazy"><img src="img/frame-04.png" alt="OneBrowse screenshot 4" loading="lazy"><img src="img/frame-05.png" alt="OneBrowse screenshot 5" loading="lazy"><img src="img/frame-06.png" alt="OneBrowse screenshot 6" loading="lazy"></div></div>
-</div></section>
-
-<section class="features"><div class="wrap">
-  <h2>What it does</h2>
-  <div class="grid">
-    <div class="card"><h3>Stops it before it loads</h3><p>Pop-up windows are refused inside the page before the site's own code runs. Overlays are cleared, scrolling is unlocked, and redirects off your site are dropped without asking.</p></div>
-    <div class="card"><h3>Three levels, per site</h3><p>Standard stops pop-ups and leaves the page alone. Strict also removes the boxes that cover a page. Nuclear strips bars, chat bubbles and anything pinned over the content.</p></div>
-    <div class="card"><h3>See what it stopped</h3><p>What Was Blocked shows every site, every day, by kind: pop-ups, redirects, overlays, nags, cookie banners answered and tracking links cleaned.</p></div>
-    <div class="card"><h3>Browse anything</h3><p>Free Browse gives you tabs, private tabs, reader view, downloads and a desktop-site switch, with the same blocking on every page. Make any page an app with one tap.</p></div>
-    <div class="card"><h3>On iPhone and iPad</h3><p>Sign in with Apple if you want your pinned sites, favourites and settings to follow you over iCloud. No account is needed to use the app. A Mac version is on its way.</p></div>
-    <div class="card"><h3>Real AirPlay</h3><p>A site's video goes to your TV as a stream, not as screen mirroring, so the picture stays full resolution.</p></div>
-  </div>
-</div></section>
-
-<section class="free"><div class="wrap">
-  <h2>Free means free</h2>
-  <p>No ads, no subscriptions, no in-app purchases, and no server: there is nowhere for your data to go. Read the <a href="privacy.html">Privacy Policy</a> — it is short.</p>
-</div></section>
-
-<footer><div class="wrap">
-  <div>© 2026 Michael Berinshteyn and Bryson · OneBrowse is free, with no ads and no subscriptions.</div>
-  <div><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
-</div></footer>
-</body></html>
+<body class="front">
+<a class="skip" href="#main">To the text</a>
+<header><a class="name" href="./"><img src="img/icon.png" width="34" height="34" alt="">OneBrowse</a>
+<nav aria-label="Pages"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main id="main">
+<section class="poster blue">
+<div><h1>Websites that act like apps</h1>
+<p>OneBrowse is a web browser for iPhone, iPad and Mac. Pin a site and one tap opens it on the whole screen, with ads, pop-ups and trackers blocked.</p>
+<a class="get" href="https://apps.apple.com/app/id6808476200">Get it on the App Store</a></div>
+<img class="phone" src="img/apps.jpg" width="1000" height="1868" alt="The Apps screen: ten websites as icons, and two videos waiting to be finished">
+</section>
+<section class="poster amber">
+<div><h2>Blocks ads while you watch</h2>
+<p>Windows you did not ask for do not open. If a page stops working, pause the blocking on that one site.</p></div>
+<img class="phone" src="img/adverts.jpg" width="1000" height="1564" alt="The page of an old film, with boxes of advertising over it on one side and without them on the other" loading="lazy">
+</section>
+<section class="poster white">
+<div><h2>Your film waits where you left it</h2>
+<p>Leave a video on a pinned site halfway, and it waits on the first screen at the minute where you stopped. Movies and shows wait there with their own covers.</p></div>
+<img class="lying" src="img/films.jpg" width="1500" height="1055" alt="A video on the Apps screen with three minutes to go" loading="lazy">
+</section>
+<section class="poster night">
+<div><h2>Videos get the whole screen</h2>
+<p>With playback speed, a sleep timer and AirPlay, on a screen of their own.</p></div>
+<img class="lying" src="img/film.jpg" width="1600" height="736" alt="A Trip to the Moon, on the whole screen of an iPhone held sideways" loading="lazy">
+</section>
+<section class="poster blue">
+<div><h2>No to cookie banners</h2>
+<p>Where a site offers “reject”, the app presses it for you.</p></div>
+<img class="piece" src="img/cookies.jpg" width="1000" height="873" alt="A cookie notice that is answered with Reject All" loading="lazy">
+</section>
+<section class="poster amber">
+<div><h2>A full browser with tabs</h2>
+<p>Tabs, private tabs, a reader, favorites, history and downloads.</p></div>
+<img class="phone" src="img/browser.jpg" width="1000" height="1561" alt="Four open tabs in Browse" loading="lazy">
+</section>
+<section class="facts"><h2>Before you try it</h2>
+<dl>
+<div><dt>What it costs</dt><dd>Nothing. There are no ads in it, no subscription and nothing to buy.</dd></div>
+<div><dt>What reaches us</dt><dd>Nothing, unless you write to us. The app has no server of its own and needs no account.</dd></div>
+<div><dt>What it can’t do</dt><dd>Some ads are part of a page and still appear. Passkeys do not work in it; sites can ask for a password instead.</dd></div>
+<div><dt>Where it runs</dt><dd>On iPhone and iPad with iOS 17 or later, on both screens of iPhone Duo, and on a Mac with macOS 14 or later.</dd></div>
+</dl>
+<a class="get" href="https://apps.apple.com/app/id6808476200">Get it on the App Store</a></section>
+</main>
+<footer><p>Made by Michael Berinshteyn and Bryson Mazur in Erie, Pennsylvania.</p>
+<p><a href="support.html">Support</a> <a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Service</a></p></footer>
+</body>
+</html>

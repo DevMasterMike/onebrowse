@@ -3,42 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OneBrowse Support</title>
-<meta name="description" content="Get help with OneBrowse: report a site from inside the app, or email us.">
+<title>OneBrowse: support</title>
+<meta name="description" content="Help with OneBrowse: report a problem from inside the app, or write to us.">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="img/icon.png" alt="">OneBrowse</a>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-</div></header>
-
-<main class="doc"><div class="wrap">
-  <h1>Support</h1>
-  <p>OneBrowse is made by two people, and we read everything that comes in.</p>
-
-  <h2>Report a site from inside the app</h2>
-  <p>Open the site, tap the shield, then <strong>Report</strong>. That builds a short diagnostic (the site, the blocking level, and the last few things the app did on that page) and hands it to the share sheet so you can send it to us. Nothing is sent on its own.</p>
-
-  <h2>Email</h2>
-  <p><a href="mailto:berinshteyn@gmail.com">berinshteyn@gmail.com</a></p>
-  <p>Prefer to write it down in public? <a href="https://github.com/DevMasterMike/onebrowse/issues">Open an issue</a> on the project’s tracker.</p>
-
-  <h2>Common questions</h2>
-  <div class="faq">
-    <details><summary>A site does not work properly with OneBrowse.</summary><p>Open the site, tap the shield and choose <strong>Pause on This Site</strong>. That site then gets an ordinary browser while everything else stays protected. If you can spare a minute, tap <strong>Report</strong> so we can fix it for everyone.</p></details>
-    <details><summary>A link on my pinned site does nothing.</summary><p>Site Lock keeps a pinned site on its own domain, so links and redirects to other sites are dropped without asking. Turn Site Lock off from the shield to follow a link elsewhere, or open the link in Free Browse.</p></details>
-    <details><summary>AirPlay sends only the sound to my TV.</summary><p>Use the AirPlay button inside OneBrowse (on iPhone it is in the Page menu, the circle with three dots) rather than Control Center. Control Center moves only the audio; the button inside the app moves the video. Some sites build the video inside the page in a way AirPlay cannot carry; for those, Screen Mirroring is the option.</p></details>
-    <details><summary>Where is my name from Sign in with Apple?</summary><p>Apple shares your name only on the very first sign-in. OneBrowse keeps it for you so it survives a reinstall. If you signed in with an early build, revoke OneBrowse under Settings → Apple Account → Sign in with Apple, then sign in again.</p></details>
-    <details><summary>Why is the app rated 17+?</summary><p>Every web browser that can reach the open web carries that rating on the App Store. OneBrowse itself shows nothing of its own.</p></details>
-    <details><summary>Is it really free?</summary><p>Yes. No ads, no subscriptions, no in-app purchases. <a href="https://apps.apple.com/app/id6808476200">Download it on the App Store</a>.</p></details>
-  </div>
-</div></main>
-
-<footer><div class="wrap">
-  <div>© 2026 Michael Berinshteyn and Bryson · OneBrowse is free, with no ads and no subscriptions.</div>
-  <div><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
-</div></footer>
-</body></html>
+<body class="text">
+<a class="skip" href="#main">To the text</a>
+<header><a class="name" href="./"><img src="img/icon.png" width="34" height="34" alt="">OneBrowse</a>
+<nav aria-label="Pages"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main id="main">
+<h1>Support</h1>
+<p class="lead">Two people make OneBrowse, and we read everything that comes in.</p>
+<h2>Report a problem</h2>
+<p>Open the site, tap the shield, then <strong>Report a Problem</strong>. The app writes an email to us with the site’s name, your settings and what was blocked there. You see it first and can change it, and nothing is sent unless you send it.</p>
+<h2>Write to us</h2>
+<p><a href="mailto:berinshteyn@gmail.com">berinshteyn@gmail.com</a></p>
+<p>You can also write it down in public, on <a href="https://github.com/DevMasterMike/onebrowse/issues">the project’s list of problems</a>. Everybody can read what stands there, so leave out what is private.</p>
+<h2>Common questions</h2>
+<details><summary>A site does not work properly</summary><p>Open it, tap the shield and choose <strong>Pause on This Site</strong>. It then opens as in any other browser, and everything else stays as it was.</p></details>
+<details><summary>I still see ads</summary><p>Some ads are part of a page and look like the rest of it. Tap the shield and choose a higher level, or <strong>Hide Something</strong> and then the part that should go.</p></details>
+<details><summary>A link on a pinned site does not open</summary><p><strong>Site Lock</strong> keeps a pinned site on its own address. The note at the foot of the page opens such a link in Browse, and the shield has the switch.</p></details>
+<details><summary>A video does not start</summary><p>Tap it once more: on many sites the first tap belongs to an ad, which the app holds back. If it stays black, pause the blocking on that site and write to us.</p></details>
+<details><summary>My TV plays only the sound</summary><p>Use the AirPlay button on the video’s own screen, not the one in Control Center. Some sites build their video in a way AirPlay can’t carry; the app tells you, and Screen Mirroring still works.</p></details>
+<details><summary>A video does not come back where I left it</summary><p>That works for videos of five minutes or more on sites that are on your Apps, also when you open them in Browse. A private tab remembers nothing.</p></details>
+<details><summary>My sites are not on my other device</summary><p>Sign in with Apple on both, in <strong>Settings</strong> under <strong>Your Sites on Every Device</strong>, with the same Apple Account. The first time can take a few minutes.</p></details>
+<details><summary>A site asks for a passkey</summary><p>Passkeys do not work in this browser. In <strong>Settings</strong>, <strong>Advanced</strong>, <strong>Signing In</strong> the app can ask sites for a password instead.</p></details>
+<details><summary>How do I delete everything?</summary><p>In <strong>Settings</strong>, <strong>Your Sites on Every Device</strong>, choose <strong>Delete Account and All Data</strong>. Without an account, deleting the app from an iPhone or iPad deletes all it kept. On a Mac, first remove your sites and favorites and use <strong>Settings</strong>, <strong>Advanced</strong>, <strong>Your Data</strong>.</p></details>
+<details><summary>Why the high age rating?</summary><p>Every app that can open the whole web gets one. OneBrowse itself brings no content.</p></details>
+<h2>In our pictures</h2>
+<p>The websites in our App Store pictures are made up. The films are <cite>A Trip to the Moon</cite> by Georges Méliès, from 1902, and deep-sea footage courtesy of NOAA Ocean Exploration, which has nothing to do with this app.</p>
+</main>
+<footer><p>Made by Michael Berinshteyn and Bryson Mazur in Erie, Pennsylvania.</p>
+<p><a href="support.html">Support</a> <a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Service</a></p></footer>
+</body>
+</html>
